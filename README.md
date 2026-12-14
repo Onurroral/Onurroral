@@ -49,7 +49,7 @@ The technologies above reflect tools used in projects and ongoing learning, rath
 
 ## Connect
 
-[Visit my portfolio](https://onurroral.github.io/onur-oral-portfolio/) · [LinkedIn](https://www.linkedin.com/in/onur-oral-5%E7%A5%A5-7a313b389/) · [Explore my repositories](https://github.com/Onurroral?tab=repositories)
+[Visit my portfolio](https://onurroral.github.io/onur-oral-portfolio/) · [LinkedIn](https://www.linkedin.com/in/onur-oral-dev/) · [Explore my repositories](https://github.com/Onurroral?tab=repositories)
 
 ---
 
