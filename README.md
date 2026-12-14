@@ -16,7 +16,9 @@ I develop mobile games, web applications and interactive digital experiences. I 
 
 I independently developed and published **BlockPop**, and I am currently working on **Gölge Avcısı (Shadow Hunter)**. My interests include gameplay programming, algorithms, responsive interfaces and creative problem-solving.
 
-I'm open to junior software, mobile and game development opportunities.
+I use AI-assisted development workflows for prototyping, coding and learning, and I am actively strengthening my programming fundamentals, debugging and independent problem-solving skills.
+
+I'm open to junior software, mobile, game development and entry-level IT opportunities where I can learn and contribute.
 
 ## Featured projects
 
@@ -36,6 +38,9 @@ I'm open to junior software, mobile and game development opportunities.
 | Web development | HTML5 · CSS3 · JavaScript · Three.js |
 | Programming | Java · OOP fundamentals · Algorithms |
 | Developer tools | Git · GitHub · VS Code |
+| AI-assisted development | AI-supported prototyping, coding, research and learning |
+
+The technologies above reflect tools used in projects and ongoing learning, rather than claims of advanced proficiency.
 
 ## Education & languages
 
@@ -44,7 +49,7 @@ I'm open to junior software, mobile and game development opportunities.
 
 ## Connect
 
-[Visit my portfolio](https://onurroral.github.io/onur-oral-portfolio/) · [Explore my repositories](https://github.com/Onurroral?tab=repositories)
+[Visit my portfolio](https://onurroral.github.io/onur-oral-portfolio/) · [LinkedIn](https://www.linkedin.com/in/onur-oral-5%E7%A5%A5-7a313b389/) · [Explore my repositories](https://github.com/Onurroral?tab=repositories)
 
 ---
 
